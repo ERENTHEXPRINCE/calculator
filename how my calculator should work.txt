@@ -1,0 +1,75 @@
+how my calculator should work
+-----------------------------------------------------
+# when you open it
+1.basic arithmetic
+2.area calculator
+3.volume calculator
+4.matrices
+5.unit converter
+6.simultaneous equation
+-----------------------------------------------------
+-----------------------------------------------------
+#basic arithmetic
++
+-
+*
+/
+**
+%
+-------------------------------------------------------
+------------------------------------------------------
+#area calculator
+area of square
+area of rectangle
+area of triangle
+area of circle
+area of trapezium
+area of parallelogram
+--------------------------------------------------------
+------------------------------------------------------
+#volume calculator
+volume of cube
+volume of cuboid
+volume of cylinder
+volume of cone
+volume of pyramid
+volume of sphere
+--------------------------------------------------------
+----------------------------------------------------------
+#matrices
++
+-
+*
+/
+------------------------------------------------------------
+-----------------------------------------------------------
+#unit convertor
+a.time
+second to minute
+minute to second
+minute to hour
+hour to minute
+hour to day
+day to hour
+day to weeks
+weeks to days
+day to months
+months to day
+day to years
+years to day
+===================================
+b.length
+mm to cm
+cm to mm
+cm to m
+m to cm
+m to km
+km to m
+====================================
+c.mass
+g to kg
+kg to g
+----------------------------------------------------------------
+#simul
+x1y1
+x2y2
